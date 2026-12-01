@@ -10,7 +10,6 @@
 ![GitHub Logo](https://i.ibb.co/z83q4YF/Screen-Shot-2020-10-30-at-18-37-30.png) Website: [Portfolio](https://leonidshv.github.io/portfolio/) <br/> Project link: [GitHub](https://github.com/LeonidShv/portfolio) <br/>html/css, БЭМ, Validators | ![GitHub Logo](https://i.ibb.co/N67dzkh/card3.jpg) Website: [hiking](https://leonidshv.github.io/hikingClub/index.html) <br/> Project link: [GitHub](https://github.com/LeonidShv/hikingClub) <br/>html/css + scss, JS, Validators
 ![GitHub Logo](https://i.ibb.co/t4X7x9g/card1.jpg) Website: [Game](https://leonidshv.github.io/gameBlog/) <br/> Project link: [GitHub](https://github.com/LeonidShv/gameBlog) <br/>html/css, Bootstrap | ![GitHub Logo](https://i.ibb.co/31cPfZz/card2.jpg) Website: [Travel](https://leonidshv.github.io/travelBlog/) <br/> Project link: [GitHub](https://github.com/LeonidShv/travelBlog) <br/>html/css, БЭМ, JS, Validators
 
-![Leonid's GitHub stats](https://github-readme-stats.vercel.app/api?username=LeonidShv&theme=dark)
 
 ## 🛠️ Skills & Tech Stack
 
