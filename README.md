@@ -46,4 +46,3 @@ Here are some ideas to get you started:
 <a href="https://ibb.co/6RN75ph"><img src="https://i.ibb.co/N67dzkh/card3.jpg" alt="card3" border="0"></a>
 <a href="https://ibb.co/yYYprzJ"><img src="https://i.ibb.co/F00XFQt/card4.jpg" alt="card4" border="0"></a>
 -->
-<a href="https://ibb.co/d7D3hkm"><img src="https://i.ibb.co/fQHKcrD/card0.jpg" alt="card0" border="0"></a>
